@@ -633,7 +633,7 @@ onkeydown=e=>{
  if(e.repeat&&!walking)return
  if(!e.repeat&&e.code==='KeyM')planBtn.click()
  if(e.code==='Digit0')targetZoom=1
- if(walking&&['KeyW','KeyS','KeyA','KeyD','ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.code)){
+ if(['KeyW','KeyS','KeyA','KeyD'].includes(e.code)||(walking&&['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.code))){
   e.preventDefault();keys[e.code]=1
  }
 }
